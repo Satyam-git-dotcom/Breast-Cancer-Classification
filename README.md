@@ -1,5 +1,9 @@
 # Breast Cancer Classification using K-Nearest Neighbors (KNN)
 
+**Name:** Satyam  
+**Registration Number:** 23BAI10557  
+**Application Number:** IN26011304  
+
 ## Objective
 The objective of this project is to develop a machine learning model to predict whether a breast tumor is Malignant (M) or Benign (B) based on diagnostic measurements. The model uses the K-Nearest Neighbors (KNN) classification algorithm to classify the tumors accurately based on the given features.
 
